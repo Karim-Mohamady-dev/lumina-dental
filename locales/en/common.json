@@ -1,1 +1,262 @@
-{"booking":{"confirmBody":"Your appointment is saved in this demo. Show the reference at the clinic reception.","confirmTitle":"Booking confirmed!","date":"Date","dateLabel":"Date","dentist":"Dentist","dentistLabel":"Dentist","details":"Appointment details","errors":{"datePast":"Please choose a date that is today or in the future.","name":"Please enter your name.","phone":"Please enter a valid phone number (at least 8 digits).","required":"Please fill in all required fields."},"name":"Your name","namePh":"e.g. Sara Ahmed","newBooking":"Book another appointment","patientLabel":"Patient","phone":"Phone number","phonePh":"e.g. 0100 123 4567","priceLabel":"Price","ref":"Booking reference","service":"Treatment","serviceLabel":"Treatment","slotTaken":"Already booked — pick another time","sub":"Pick a treatment, a dentist and a time. Your booking is saved on this device.","submit":"Confirm booking","time":"Time slot","timeLabel":"Time","title":"Book an Appointment"},"common":{"close":"Close","demo":"Demo","language":"العربية"},"dentists":{"choose":"Choose this dentist","items":{"layla":{"bio":"Gentle with nervous patients and kids. 12 years of family dentistry.","name":"Dr. Layla Hassan","role":"Family & General Dentist"},"omar":{"bio":"Implants, extractions and full smile rebuilds. 15 years of surgical care.","name":"Dr. Omar Nasser","role":"Implant Surgeon"},"sara":{"bio":"Whitening, veneers and smile design. 9 years of cosmetic dentistry.","name":"Dr. Sara Adel","role":"Cosmetic Dentist"}},"sub":"Three dentists, one goal: a healthier, brighter smile.","title":"Meet Your Dentists"},"footer":{"address":"12 Bright Smile Street, Cairo","demo":"Demo site — all dentists, prices, appointments and scan results are for demonstration only. No real appointments are made and no medical advice is given.","hours":"Sat – Thu, 10:00 – 21:00","hoursTitle":"Clinic hours","rights":"Lumina Dental. All rights reserved.","tagline":"The website that builds a smile."},"hero":{"badge":"Lumina Dental · Modern Dental Clinic","ctaBook":"Book an appointment","ctaScan":"Try the 10-second smile scan","statsPatients":"Happy patients","statsPatientsLabel":"12,400+","statsRating":"Average rating","statsRatingLabel":"4.9 / 5","statsYears":"Years of care","statsYearsLabel":"15","sub":"Cleanings, whitening, braces and implants — gentle care, honest prices, and a smile you will want to show off.","titleA":"THE WEBSITE THAT","titleB":"BUILDS A SMILE"},"mybookings":{"cancel":"Cancel","cancelled":"Booking cancelled.","empty":"No appointments yet.","emptyHint":"Book a treatment above and it will appear here.","status":"Confirmed","sub":"Your appointments, saved on this device.","title":"My Bookings"},"nav":{"booking":"Book","dentists":"Dentists","myBookings":"My bookings","scan":"Smile scan","services":"Treatments","smile":"Smile","top":"Top"},"scan":{"again":"Scan again","demoNote":"Fun demo only — this is not a medical diagnosis. For real advice, see a dentist.","recommended":"Recommended treatment","resultTitle":"Your smile scan result","scanning":"Scanning your smile…","score":"Smile score","scoreLabel":"out of 100","secondsLeft":"seconds left","start":"Start the 10-second scan","sub":"Press start and smile at the screen. Ten seconds later you get a fun smile score and a treatment suggestion.","tip":"Tip: smile wide and keep still for the best demo result.","title":"The 10-Second Smile Scan"},"services":{"book":"Select for booking","demoNote":"Demo prices — shown for illustration only.","duration":"Duration","items":{"braces":{"desc":"Straighten your teeth with modern clear or metal braces, with regular check-ins.","duration":"18 months","name":"Braces","price":"$1,200"},"checkup":{"desc":"Full dental check-up with X-ray, gum check and a personal care plan.","duration":"30 min","name":"Check-up","price":"$25"},"cleaning":{"desc":"Deep cleaning and polish that removes plaque and leaves teeth fresh and smooth.","duration":"45 min","name":"Cleaning & Polish","price":"$45"},"implants":{"desc":"A permanent, natural-looking replacement for a missing tooth.","duration":"2 visits","name":"Dental Implants","price":"$900"},"veneers":{"desc":"Thin porcelain shells that reshape and brighten your front teeth.","duration":"2 visits","name":"Veneers","price":"$350"},"whitening":{"desc":"Professional whitening for visibly brighter teeth in a single visit.","duration":"60 min","name":"Teeth Whitening","price":"$120"}},"price":"Price","select":"Selected","selected":"Selected for booking","sub":"Six treatments, honest prices. Tap one and it is added to your booking.","title":"Treatments & Prices"},"smile":{"after":"After","before":"Before","brightNote":"Bright, polished smile — after whitening at Lumina.","drag":"Drag the divider to compare","dullNote":"Dull, stained smile — before treatment.","sub":"Drag the handle across the smile and see what professional whitening can do.","title":"See the Difference"},"summary":{"bookNow":"Book this appointment","date":"Date","dentist":"Dentist","empty":"Pick a treatment above to start your booking.","price":"Price","service":"Treatment","time":"Time","title":"Your Booking Summary","total":"Total"},"testimonials":{"items":{"t1":{"name":"Mona K.","quote":"I was scared of dentists for years. Dr. Layla was so gentle I actually fell asleep during my cleaning.","role":"Cleaning patient"},"t2":{"name":"Ahmed R.","quote":"One whitening session and my smile is three shades brighter. My wedding photos look amazing.","role":"Whitening patient"},"t3":{"name":"Yara S.","quote":"My braces journey took 18 months and the team checked in at every step. Worth every visit.","role":"Braces patient"},"t4":{"name":"Karim M.","quote":"The implant feels like my own tooth. Booking online took two minutes and the price was exactly as shown.","role":"Implant patient"}},"next":"Next testimonial","prev":"Previous testimonial","sub":"Real words from patients who smiled again.","title":"Smiles That Came Back"}}
+{
+  "nav": {
+    "product": "Treatments",
+    "features": "Prices",
+    "how": "Your visit",
+    "pricing": "Plans",
+    "faq": "FAQ",
+    "cta": "Book a check-up",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Zamalek · open 9 to 8",
+    "title": "The website that builds a smile",
+    "subtitle": "A dental clinic that tells you the price before you sit in the chair. Every plan is shown on a timeline, from the first clean to the last crown, with what it costs and how many visits it takes.",
+    "proof": "Prices published · plans on a timeline · 24h check-up call",
+    "trust": "2,900 patients since 2018",
+    "photoAlt": "A bright dental clinic chair",
+    "caption": "A six-visit plan, priced up front"
+  },
+  "panel": {
+    "label": "A plan",
+    "note": "Every plan shows the visits, the price and the dates before you agree to anything.",
+    "items": [
+      {
+        "name": "Visit 1 · Check-up",
+        "meta": "X-ray, clean · 45 min · EGP 600",
+        "value": "Week 1"
+      },
+      {
+        "name": "Visit 2 · Fillings",
+        "meta": "Two fillings · 60 min · EGP 1,800",
+        "value": "Week 2"
+      },
+      {
+        "name": "Visit 3 · Crown prep",
+        "meta": "One molar · 90 min · EGP 4,200",
+        "value": "Week 4"
+      },
+      {
+        "name": "Visit 4 · Fit",
+        "meta": "Crown fitted · 40 min · included",
+        "value": "Week 6"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "600",
+        "label": "EGP for a check-up and clean, published"
+      },
+      {
+        "value": "24",
+        "label": "hours before we call to check on you"
+      },
+      {
+        "value": "2,900",
+        "label": "patients since the clinic opened"
+      },
+      {
+        "value": "6",
+        "label": "dentists, each with their own speciality"
+      }
+    ],
+    "note": "No treatment starts without a written plan and a price."
+  },
+  "problem": {
+    "eyebrow": "Why Lumina",
+    "title": "Nobody tells you the price until after",
+    "text": "You sit in the chair, hear a number, and agree because you are already lying down. Then the plan changes halfway and the number goes up.",
+    "items": [
+      {
+        "title": "Prices on the site",
+        "text": "Every common treatment with its price, updated when the clinic's costs change, not when someone asks."
+      },
+      {
+        "title": "A plan you can read",
+        "text": "Visits, dates and costs on one timeline, printed and sent to you before the first appointment."
+      },
+      {
+        "title": "A call after",
+        "text": "Anything bigger than a clean gets a call the next day, from the dentist who did it."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Prices",
+    "title": "What things cost",
+    "items": [
+      {
+        "title": "Check-up and clean",
+        "text": "EGP 600, including X-rays, 45 minutes, and a written plan if anything needs doing."
+      },
+      {
+        "title": "Fillings",
+        "text": "EGP 900 per filling, composite, with the shade matched to the tooth."
+      },
+      {
+        "title": "Crowns",
+        "text": "EGP 4,200 for a zirconia crown, including the prep, the temporary and the fit."
+      },
+      {
+        "title": "Root canal",
+        "text": "EGP 3,500 for a single-root tooth, done in one visit where the tooth allows."
+      },
+      {
+        "title": "Whitening",
+        "text": "EGP 2,800 for in-clinic whitening, with a take-home tray included."
+      },
+      {
+        "title": "Implants",
+        "text": "EGP 18,000, including the scan, the fixture and the crown, quoted after a scan."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Your visit",
+    "title": "How a visit goes",
+    "items": [
+      {
+        "title": "Book and send the X-ray",
+        "text": "If you have a recent X-ray, send it and the dentist reads it before you come in."
+      },
+      {
+        "title": "The appointment",
+        "text": "The dentist shows you the screen, explains the options, and writes the plan with prices before anything starts."
+      },
+      {
+        "title": "The next day",
+        "text": "A call from the clinic, from the dentist who treated you, not from a call centre."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Patients",
+    "title": "What patients say",
+    "items": [
+      {
+        "quote": "I got the plan by email with the price before I agreed to anything. I have never had that from a dentist in Cairo.",
+        "name": "Salma Refaat",
+        "role": "Patient since 2021",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The call the next day was from the dentist herself, not a receptionist. Small thing, but it is why I send people here.",
+        "name": "Amr Kandil",
+        "role": "Zamalek",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans",
+    "title": "Three ways in",
+    "subtitle": "Prices are the same whether you pay at the desk or in instalments over three months.",
+    "monthly": "Price",
+    "yearly": "Visits",
+    "yearlyNote": "Typical",
+    "note": "Prices in EGP, including X-rays where listed.",
+    "popular": "Most patients start here",
+    "tiers": [
+      {
+        "name": "Check-up",
+        "desc": "Clean and X-rays",
+        "priceMonthly": "EGP 600",
+        "priceYearly": "1",
+        "period": "one visit",
+        "features": [
+          "X-rays included",
+          "45 minutes",
+          "Written plan",
+          "No treatment sold on the day"
+        ],
+        "cta": "Book a check-up"
+      },
+      {
+        "name": "Restore",
+        "desc": "Fillings and a crown",
+        "priceMonthly": "EGP 6,000",
+        "priceYearly": "4",
+        "period": "per plan",
+        "features": [
+          "Two fillings",
+          "One zirconia crown",
+          "Four visits",
+          "24-hour call"
+        ],
+        "cta": "Book a check-up"
+      },
+      {
+        "name": "Full smile",
+        "desc": "Whitening and alignment",
+        "priceMonthly": "EGP 24,000",
+        "priceYearly": "9",
+        "period": "per plan",
+        "features": [
+          "Whitening",
+          "Clear aligners",
+          "Nine visits",
+          "Retainer included"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you book",
+    "items": [
+      {
+        "q": "Will the price change?",
+        "a": "Only if the X-ray shows something the check-up could not, and then you get a new written plan before anything is done."
+      },
+      {
+        "q": "Do you take insurance?",
+        "a": "We work with four Egyptian insurers and give you a receipt for the rest. The list is on the prices page."
+      },
+      {
+        "q": "Can I pay in instalments?",
+        "a": "Yes, over three months at no extra cost for plans over EGP 5,000."
+      }
+    ]
+  },
+  "final": {
+    "title": "Book a check-up",
+    "text": "EGP 600, X-rays included, and a written plan before anything else.",
+    "cta": "Book a check-up",
+    "note": "Zamalek · Open 9 to 8 · Prices published",
+    "photoAlt": "A dental clinic reception with plants"
+  },
+  "form": {
+    "label": "Phone or email",
+    "placeholder": "you@example.com",
+    "button": "Book a check-up",
+    "errorRequired": "Enter a phone or email so we can book you in.",
+    "errorEmail": "That does not look right. Check it and try again.",
+    "success": "Thanks. We will confirm your appointment today.",
+    "privacyNote": "We use your contact only for the appointment."
+  },
+  "footer": {
+    "tagline": "A dental clinic in Zamalek with published prices and a plan you can read before you agree.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Lumina keeps your appointment and treatment records for your care only.",
+    "termsText": "This is a demo terms notice. Treatment plans are quoted in writing and only change after a new X-ray and a new plan."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and your appointment.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample plan",
+    "backTop": "Back to top"
+  }
+}
